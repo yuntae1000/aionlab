@@ -76,9 +76,9 @@ description: 경희대학교 전자공학부 정윤태 교수(Yoontae Jake Jung)
         <span class="news-copy"><small>CONFERENCE</small><strong>ICCAD 2026 features IMC-Diff, our compute-in-memory architecture for integer-only diffusion inference.</strong></span>
         <span class="news-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="news-item" href="{{ '/people/#under-graduate-students' | relative_url }}">
-        <time class="news-date" datetime="2026-09">2026 September</time>
-        <span class="news-copy"><small>STUDENT NEWS</small><strong>Heetae Lee will join AION Lab as an M.S. student in March 2027.</strong></span>
+      <a class="news-item" href="https://iceic.org/2027/pages/tutorials.vm">
+        <time class="news-date" datetime="2026-11-02">2026 November</time>
+        <span class="news-copy"><small>UPCOMING TALK</small><strong>Prof. Jung is scheduled to give a tutorial on neural recording ICs at ICEIC 2027 in Fukuoka on January 25.</strong></span>
         <span class="news-arrow" aria-hidden="true">↗</span>
       </a>
     </div>
