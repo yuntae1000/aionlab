@@ -98,6 +98,8 @@ description: Selected journal articles, conference papers, and patents from our 
 
 ## Patents
 
+1. [US 2026/0238225 A1](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260238225) (Published Application): Noise-Shaping SAR-Nested DSM for Wide Input Signal Range and Input Impedance Boosting for Bio-Signal Recording, Aug. 2026.
+
 1. [KR10-2021-0189924](https://patents.google.com/patent/KR102651909B1/en) (Granted): Impedance Measuring Apparatus and Impedance Measuring Method, Mar. 2024.
 
 1. [KR10-2520512](https://patents.google.com/patent/KR102520512B1/en) (Granted): Band Pass Modulator Capable of Controlling Passing Frequency Band, Apr. 2023.
