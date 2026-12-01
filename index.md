@@ -56,34 +56,29 @@ description: 경희대학교 전자공학부 정윤태 교수(Yoontae Jake Jung)
       <p class="section-aside">Updates from the lab.</p>
     </div>
     <div class="news-list">
-      <a class="news-item" href="{{ '/publications' | relative_url }}">
+      <a class="news-item" href="https://doi.org/10.1109/TBCAS.2026.3714087">
+        <time class="news-date" datetime="2026-12">2026 December</time>
+        <span class="news-copy"><small>PUBLICATION</small><strong>Our 128-channel neural digitization and spike-sorting SoC appears in the December issue of IEEE TBCAS.</strong></span>
+        <span class="news-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="news-item" href="https://www.mdpi.com/1424-8220/26/23/7554">
+        <time class="news-date" datetime="2026-11-30">2026 November</time>
+        <span class="news-copy"><small>PUBLICATION</small><strong>Our low-power electromagnetic sensor interface for 3D localization appears in Sensors.</strong></span>
+        <span class="news-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="news-item" href="https://conf.theieie.org/2026f/pages/yls.vm">
+        <time class="news-date" datetime="2026-11-27">2026 November</time>
+        <span class="news-copy"><small>TALK</small><strong>The IEIE Fall Conference’s Young Leaders’ Symposium lists Prof. Jung’s talk on low-power neural recording ICs.</strong></span>
+        <span class="news-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="news-item" href="https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=41">
+        <time class="news-date" datetime="2026-11-09">2026 November</time>
+        <span class="news-copy"><small>CONFERENCE</small><strong>ICCAD 2026 features IMC-Diff, our compute-in-memory architecture for integer-only diffusion inference.</strong></span>
+        <span class="news-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="news-item" href="{{ '/people/#under-graduate-students' | relative_url }}">
         <time class="news-date" datetime="2026-09">2026 September</time>
-        <span class="news-copy"><small>PUBLICATION</small><strong>Our 9.8-μW capacitance-to-digital converter appears in IEEE TCAS-II.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="news-item" href="{{ '/publications' | relative_url }}">
-        <time class="news-date" datetime="2026-09">2026 September</time>
-        <span class="news-copy"><small>PUBLICATION · ACCEPTED</small><strong>Our 1.64-Nef biopotential-recording amplifier paper accepted for presentation at IEEE ESSERC 2026.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="news-item" href="{{ '/publications' | relative_url }}">
-        <time class="news-date" datetime="2026-07">2026 July</time>
-        <span class="news-copy"><small>PUBLICATION · ACCEPTED</small><strong>“IMC-Diff” accepted at IEEE/ACM ICCAD 2026.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="news-item" href="{{ '/publications' | relative_url }}">
-        <time class="news-date" datetime="2026-07">2026 July</time>
-        <span class="news-copy"><small>PUBLICATION</small><strong>Our 128-channel neural digitization and spike sorting SoC appears in IEEE TBCAS.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="news-item" href="{{ '/people/' | relative_url }}">
-        <time class="news-date" datetime="2026-03">2026 March</time>
-        <span class="news-copy"><small>LAB</small><strong>AION Lab opens at Kyung Hee University.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="news-item" href="{{ '/publications' | relative_url }}">
-        <time class="news-date" datetime="2025-07">2025 July</time>
-        <span class="news-copy"><small>PUBLICATION</small><strong>Our work on human–robot interaction appears in Nature Reviews Electrical Engineering.</strong></span>
+        <span class="news-copy"><small>STUDENT NEWS</small><strong>Heetae Lee will join AION Lab as an M.S. student in March 2027.</strong></span>
         <span class="news-arrow" aria-hidden="true">↗</span>
       </a>
     </div>
