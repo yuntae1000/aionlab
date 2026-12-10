@@ -8,7 +8,7 @@ description: 경희대학교 전자공학부 정윤태 교수(Yoontae Jake Jung)
 <section class="home-hero">
   <div class="shell">
     <div class="hero-copy">
-      <p class="eyebrow">AION LAB · KYUNG HEE UNIVERSITY</p>
+      <p class="eyebrow">AION LAB<br>Analog Intelligence On-Chip Neural Circuit Lab</p>
       <h1>Circuits for <em>what matters.</em></h1>
       <p class="hero-lead">Analog and mixed-signal circuits for neural interfaces, intelligent sensing, and on-chip computing.</p>
       <p class="hero-affiliation" lang="ko">경희대학교 전자공학부 <a href="{{ '/people/professor/' | relative_url }}">정윤태 교수</a> 연구실</p>
