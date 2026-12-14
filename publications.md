@@ -22,7 +22,7 @@ description: Selected journal articles, conference papers, and patents from our 
 
 1. Donghyeon Yi, Donghwan Kwon, **Yoontae Jung**, Ik-Joon Chang, and Minkyu Je, “[IMC-Diff: An Activation-Centric IMC Architecture for True Integer-Only Diffusion Inference](https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=41)”, *Proc. ACM/IEEE International Conference on Computer-Aided Design (ICCAD)*, Nov. 2026.
 
-1. G. Yun, H. Choi, **Yoontae Jung**, S. Ha, and M. Je, “[A 9.8-μW 29.5-aF<sub>rms</sub> Continuous-Time Noise-Shaping SAR Capacitance-to-Digital Converter](https://ieeexplore.ieee.org/abstract/document/11717538/)”, *IEEE Transactions on Circuits and Systems II: Express Briefs*, Sep. 2026.
+1. G. Yun, H. Choi, **Yoontae Jung**, S. Ha, and M. Je, “[A 9.8-μW 29.5-aF<sub>rms</sub> Continuous-Time Noise-Shaping SAR Capacitance-to-Digital Converter](https://doi.org/10.1109/TCSII.2026.3738737)”, *IEEE Transactions on Circuits and Systems II: Express Briefs*, Early Access, Sep. 2026.
 
 1. Joowon Kim, Jimin Koo, Christopher Santos, Haidam Choi, Yegeun Kim, Chang-Hoon Seok, **Yoontae Jung**, Sohmyung Ha, Joonho Gil, Soon-Jae Kweon, and Minkyu Je, “[A 1.64-NEF Discrete-Time Closed-Loop Series-Parallel Amplifier for Biopotential Recording with 139-V<sub>PP</sub> Common-Mode Interference Tolerance](https://doi.org/10.1109/ESSERC71398.2026.11782089)”, *Proc. IEEE European Solid-State Electronics Research Conference (ESSERC)*, pp. 689–692, Sep. 2026.
 
