@@ -18,11 +18,11 @@ description: Selected journal articles, conference papers, and patents from our 
 
 1. Y. Chen, X. Xing, X. Yang, **Yoontae Jung**, B. Tacca, M. Verhelst, G. Gielen, and C. M. Lopez, “[A 128-Channel Level-Crossing-Based Neural Digitization and Spike Sorting SoC With Compact Spatiotemporal Feature Extraction](https://doi.org/10.1109/TBCAS.2026.3714087)”, *IEEE Transactions on Biomedical Circuits and Systems*, vol. 20, no. 6, pp. 972–983, Dec. 2026.
 
+1. G. Yun, H. Choi, **Yoontae Jung**, S. Ha, and M. Je, “[A 9.8-μW 29.5-aF<sub>rms</sub> Continuous-Time Noise-Shaping SAR Capacitance-to-Digital Converter](https://doi.org/10.1109/TCSII.2026.3738737)”, *IEEE Transactions on Circuits and Systems II: Express Briefs*, vol. 73, no. 12, pp. 1377–1381, Dec. 2026.
+
 1. CheolJun Park, Minkyu Je, and **Yoontae Jung**, “[A Low-Power Lock-In Amplifier-Based Electromagnetic Sensor Interface IC with Input-Derived Phase-Tracking Demodulation for 3D Localization](https://www.mdpi.com/1424-8220/26/23/7554)”, *Sensors*, vol. 26, no. 23, article 7554, Nov. 2026.
 
 1. Donghyeon Yi, Donghwan Kwon, **Yoontae Jung**, Ik-Joon Chang, and Minkyu Je, “[IMC-Diff: An Activation-Centric IMC Architecture for True Integer-Only Diffusion Inference](https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=41)”, *Proc. ACM/IEEE International Conference on Computer-Aided Design (ICCAD)*, Nov. 2026.
-
-1. G. Yun, H. Choi, **Yoontae Jung**, S. Ha, and M. Je, “[A 9.8-μW 29.5-aF<sub>rms</sub> Continuous-Time Noise-Shaping SAR Capacitance-to-Digital Converter](https://doi.org/10.1109/TCSII.2026.3738737)”, *IEEE Transactions on Circuits and Systems II: Express Briefs*, Early Access, Sep. 2026.
 
 1. Joowon Kim, Jimin Koo, Christopher Santos, Haidam Choi, Yegeun Kim, Chang-Hoon Seok, **Yoontae Jung**, Sohmyung Ha, Joonho Gil, Soon-Jae Kweon, and Minkyu Je, “[A 1.64-NEF Discrete-Time Closed-Loop Series-Parallel Amplifier for Biopotential Recording with 139-V<sub>PP</sub> Common-Mode Interference Tolerance](https://doi.org/10.1109/ESSERC71398.2026.11782089)”, *Proc. IEEE European Solid-State Electronics Research Conference (ESSERC)*, pp. 689–692, Sep. 2026.
 
