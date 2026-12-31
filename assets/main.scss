@@ -294,6 +294,9 @@ h1, h2, h3, h4 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.1
 .student-member { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 17px; padding: 21px; border: 1px solid var(--line); }
 .student-member--text-only { display: block; }
 .student-member--with-photo { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 26px; padding: 24px; }
+#graduate-students .student-member { padding: 21px; }
+#graduate-students .student-member--with-photo { grid-template-columns: minmax(0, 1fr) 108px; gap: 16px; }
+#graduate-students .student-photo { order: 1; width: 108px; height: auto; }
 .student-member--featured { grid-column: 1 / -1; }
 .student-member--poster { align-items: center; }
 .student-photo { display: block; width: 148px; height: 178px; object-fit: cover; object-position: center 20%; }
@@ -337,6 +340,10 @@ h1, h2, h3, h4 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.1
 .footer-meta { display: flex; flex-direction: column; align-items: end; gap: 13px; font-size: .84rem; }
 .footer-meta a { color: white; }
 .footer-meta a:hover { color: var(--teal-bright); }
+
+@media (max-width: 950px) {
+  #graduate-students .student-member-grid { grid-template-columns: 1fr; }
+}
 
 @media (max-width: 850px) {
   .header-inner { min-height: 72px; }
@@ -400,6 +407,9 @@ h1, h2, h3, h4 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.1
   .student-group-heading h3 { font-size: 1.48rem; }
   .student-member { grid-template-columns: 52px minmax(0, 1fr); gap: 12px; padding: 16px; }
   .student-member--with-photo { grid-template-columns: 1fr; gap: 16px; }
+  #graduate-students .student-member { padding: 16px; }
+  #graduate-students .student-member--with-photo { grid-template-columns: 1fr; }
+  #graduate-students .student-photo { order: 0; }
   .student-photo { width: 120px; height: 154px; }
   .student-avatar { width: 52px; height: 62px; }
   .students-page .student-groups { margin-left: 0; }
