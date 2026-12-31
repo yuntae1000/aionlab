@@ -5,12 +5,14 @@
     - name: Heetae Lee
       name_ko: 이희태
       role: Master’s Student · 2027.03~
+      education: B.S. Kyung Hee University
       email: heetae30@khu.ac.kr
       focus: Event-Driven ADC, Radiation-Hardened Circuits
       photo: /assets/people/heetae-lee.jpg
     - name: Haeun Ji
       name_ko: 지하은
       role: Master’s Student · 2027.03~
+      education: B.S. Kyung Hee University
       focus: Neural Interface ICs, AI-Assisted Analog/Mixed Circuit Design
 
 - id: co-supervising-students

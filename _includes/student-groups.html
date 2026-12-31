@@ -20,6 +20,7 @@
             {% if member.name %}<span{% if member.name_ko %} class="student-name-en"{% endif %}>{{ member.name | escape }}</span>{% endif %}
           </h4>
           {% if member.research %}<p class="student-research">{{ member.research | escape }}</p>{% elsif member.role %}<p class="student-role">{{ member.role }}</p>{% endif %}
+          {% if member.education %}<p class="student-education">{{ member.education | escape }}</p>{% endif %}
           {% if member.email %}<a class="student-email" href="mailto:{{ member.email }}">{{ member.email }}</a>{% endif %}
           {% if member.focus %}<p class="student-focus">{{ member.focus }}</p>{% endif %}
           {% if member.note %}<p class="student-note"{% if member.note_lang %} lang="{{ member.note_lang | escape }}"{% endif %}>{{ member.note | escape }}</p>{% endif %}
