@@ -57,6 +57,11 @@ description: 경희대학교 전자공학부 정윤태 교수(Yoontae Jake Jung)
       <p class="section-aside">Updates from the lab.</p>
     </div>
     <div class="news-list">
+      <a class="news-item" href="{{ '/people/#graduate-students' | relative_url }}">
+        <time class="news-date" datetime="2027-01">2027 January</time>
+        <span class="news-copy"><small>WELCOME</small><strong>Congratulations, Heetae Lee and Haeun Ji, on your admission to the master’s program! We’re excited to welcome you to AION Lab in March.</strong></span>
+        <span class="news-arrow" aria-hidden="true">↗</span>
+      </a>
       <a class="news-item" href="https://doi.org/10.1109/TBCAS.2026.3714087">
         <time class="news-date" datetime="2026-12">2026 December</time>
         <span class="news-copy"><small>PUBLICATION</small><strong>Our 128-channel neural digitization and spike-sorting SoC appears in the December issue of IEEE TBCAS.</strong></span>
