@@ -32,8 +32,9 @@ description: 경희대학교 전자공학부 정윤태 교수(Yoontae Jake Jung)
     <div class="notice-grid">
       <article class="notice-card">
         <span class="status-pill">OPEN POSITIONS</span>
-        <h3>2027 Spring, Graduate Students <span class="notice-local" lang="ko">(2027 전기 대학원생모집)</span></h3>
-        <p>We welcome PhD and MS applicants interested in analog and mixed-signal ICs, neural interfaces, data converters, and on-chip AI.</p>
+        <h3>Fall 2027 Graduate Admissions <span class="notice-local" lang="ko">2027년 가을학기 대학원 신입생 모집</span></h3>
+        <p>Applications for Spring 2027 are closed. We are now accepting applications for Fall 2027 MS and PhD programs.</p>
+        <p lang="ko">2027년 봄학기 대학원생 모집은 마감되었습니다. 현재 2027년 가을학기 석사·박사과정 지원을 받고 있습니다.</p>
         <a class="text-link" href="{{ '/people/#graduate-students' | relative_url }}">View students <span aria-hidden="true">↗</span></a>
       </article>
       <article class="notice-card">
