@@ -1,0 +1,29 @@
+- date: "2027-01"
+  category: WELCOME
+  title: "Congratulations, Heetae Lee and Haeun Ji, on your admission to the master’s program! We’re excited to welcome you to AION Lab in March."
+  url: "/people/#graduate-students"
+
+- date: "2026-12"
+  category: PUBLICATION
+  title: "Our 128-channel neural digitization and spike-sorting SoC appears in the December issue of IEEE TBCAS."
+  url: "https://doi.org/10.1109/TBCAS.2026.3714087"
+
+- date: "2026-11-30"
+  category: PUBLICATION
+  title: "Our low-power electromagnetic sensor interface for 3D localization appears in Sensors."
+  url: "https://www.mdpi.com/1424-8220/26/23/7554"
+
+- date: "2026-11-27"
+  category: TALK
+  title: "The IEIE Fall Conference’s Young Leaders’ Symposium lists Prof. Jung’s talk on low-power neural recording ICs."
+  url: "https://conf.theieie.org/2026f/pages/yls.vm"
+
+- date: "2026-11-09"
+  category: CONFERENCE
+  title: "ICCAD 2026 features IMC-Diff, our compute-in-memory architecture for integer-only diffusion inference."
+  url: "https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=41"
+
+- date: "2026-11-02"
+  category: UPCOMING TALK
+  title: "Prof. Jung is scheduled to give a tutorial on neural recording ICs at ICEIC 2027 in Fukuoka on January 25."
+  url: "https://iceic.org/2027/pages/tutorials.vm"

@@ -14,7 +14,8 @@ This file summarizes the decisions from the website editing conversation so a ne
 
 - This should read as an **academic research lab** website, with clean typography and restrained styling. The home slogan is **“Circuits for what matters.”** Inspiration included the KU Selene and KHU EDA lab websites, but the AION Lab site has its own layout.
 - The header uses the renewed AION Lab mark and the Kyung Hee University logo. Navigation is Research, Publication, People, Talks, Photo, Contact.
-- The home page order is hero, **Notice**, News, Contact. The 2027 spring graduate recruitment notice is prominent; news dates show year and month. The home introduction identifies the lab as **경희대학교 전자공학부 정윤태 교수 연구실**.
+- The home page order is hero, **Notice**, News, Contact. The home introduction identifies the lab as **경희대학교 전자공학부 정윤태 교수 연구실**.
+- **Homepage News shows only the five most recent announcements, newest first.** Add or update entries in `_data/news.yml`. Use the announcement date in quotes (`YYYY-MM-DD`, or `YYYY-MM` if only the month is known). Keep older entries in the data file. The loop in `index.md` sorts by date, limits the list to five and displays the year and month. After editing, verify the rendered count, order and links.
 - The professor is **Yoontae (Jake) Jung / 정윤태**, Assistant Professor in the **School of Electronic Engineering**. Use **전자공학부** in Korean, not 전자공학과. The original full-resolution portrait is `assets/people/jake.jpg`.
 - People shows Professor and Students directly on one page. Student groups are Graduate Students, Co-supervising Students, and Undergraduate Students. The graduate group currently has one “Join AION Lab” recruitment poster; the co-supervising group has Jimin Koo; the undergraduate group includes Heetae Lee and the other listed students. Member data lives in `_data/students.yml`; shared rendering lives in `_includes/student-groups.html`. Heetae is a one-row featured entry with his photo and an incoming M.S. note. Other undergraduates are text entries in a two-column layout without portrait placeholders.
 - Publications combine journal and conference entries under **year headings**, newest first. The 2026 list includes the accepted ICCAD “IMC-Diff” paper and the IEEE TBCAS neural digitization and spike sorting paper. Check publication details against authoritative sources before changing factual claims.
@@ -26,7 +27,8 @@ This file summarizes the decisions from the website editing conversation so a ne
 
 ## Editing map
 
-- `index.md`: home hero, notices, news, contact preview, and Korean affiliation.
+- `index.md`: home hero, notices, News template, contact preview, and Korean affiliation.
+- `_data/news.yml`: homepage News entries and links.
 - `research.md`, `publications.md`, `talks.md`, `photos.md`, `member-gathering.md`, `contact.md`: page content.
 - `people.md`, `professor.md`, `_data/students.yml`, `_includes/student-groups.html`: people content.
 - `_includes/header.html`, `_includes/head.html`, `_config.yml`: navigation and site metadata.

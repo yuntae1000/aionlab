@@ -57,36 +57,14 @@ description: 경희대학교 전자공학부 정윤태 교수(Yoontae Jake Jung)
       <p class="section-aside">Updates from the lab.</p>
     </div>
     <div class="news-list">
-      <a class="news-item" href="{{ '/people/#graduate-students' | relative_url }}">
-        <time class="news-date" datetime="2027-01">2027 January</time>
-        <span class="news-copy"><small>WELCOME</small><strong>Congratulations, Heetae Lee and Haeun Ji, on your admission to the master’s program! We’re excited to welcome you to AION Lab in March.</strong></span>
+      {% assign news = site.data.news | sort: 'date' | reverse %}
+      {% for item in news limit: 5 %}
+      <a class="news-item" href="{{ item.url | relative_url | escape }}">
+        <time class="news-date" datetime="{{ item.date }}">{{ item.date | slice: 0, 7 | append: '-01' | date: '%Y %B' }}</time>
+        <span class="news-copy"><small>{{ item.category | escape }}</small><strong>{{ item.title | escape }}</strong></span>
         <span class="news-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="news-item" href="https://doi.org/10.1109/TBCAS.2026.3714087">
-        <time class="news-date" datetime="2026-12">2026 December</time>
-        <span class="news-copy"><small>PUBLICATION</small><strong>Our 128-channel neural digitization and spike-sorting SoC appears in the December issue of IEEE TBCAS.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="news-item" href="https://www.mdpi.com/1424-8220/26/23/7554">
-        <time class="news-date" datetime="2026-11-30">2026 November</time>
-        <span class="news-copy"><small>PUBLICATION</small><strong>Our low-power electromagnetic sensor interface for 3D localization appears in Sensors.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="news-item" href="https://conf.theieie.org/2026f/pages/yls.vm">
-        <time class="news-date" datetime="2026-11-27">2026 November</time>
-        <span class="news-copy"><small>TALK</small><strong>The IEIE Fall Conference’s Young Leaders’ Symposium lists Prof. Jung’s talk on low-power neural recording ICs.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="news-item" href="https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=41">
-        <time class="news-date" datetime="2026-11-09">2026 November</time>
-        <span class="news-copy"><small>CONFERENCE</small><strong>ICCAD 2026 features IMC-Diff, our compute-in-memory architecture for integer-only diffusion inference.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="news-item" href="https://iceic.org/2027/pages/tutorials.vm">
-        <time class="news-date" datetime="2026-11-02">2026 November</time>
-        <span class="news-copy"><small>UPCOMING TALK</small><strong>Prof. Jung is scheduled to give a tutorial on neural recording ICs at ICEIC 2027 in Fukuoka on January 25.</strong></span>
-        <span class="news-arrow" aria-hidden="true">↗</span>
-      </a>
+      {% endfor %}
     </div>
   </div>
 </section>
